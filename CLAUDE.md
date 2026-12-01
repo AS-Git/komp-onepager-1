@@ -52,7 +52,7 @@ Tag `v1` = Stand von Version 1 vor den inhaltlichen Korrekturen (liegt evtl. noc
 
 ## Offene Punkte
 
-- Platzhalter im Code mit `[…]` markiert: `[DOMAIN]` (Canonical, JSON-LD), `[BEWERTUNGEN]` und `[GOOGLE-PROFIL]` (Bewertungs-Sektion ist per `hidden` ausgeblendet, bis echte Google-Bewertungen vorliegen), Impressum und Datenschutz sind aus der bisherigen Website übernommen (Stand Datenschutz Dez. 2024), die Datenschutzerklärung ist an diese Seite angepasst (keine Cookies, Schadensformular, Spamschutz, lokale Schriften, Google Maps erst nach Klick). Hoster bleibt Mittwald (bestätigt). Adresse der IHK Offenbach im Impressum bestätigt. Herr Thiel wird in Version 5 nur im Impressum genannt.
+- Platzhalter im Code mit `[…]` markiert: `[BEWERTUNGEN]` und `[GOOGLE-PROFIL]` (Bewertungs-Sektion ist per `hidden` ausgeblendet, bis echte Google-Bewertungen vorliegen), Impressum und Datenschutz sind aus der bisherigen Website übernommen (Stand Datenschutz Dez. 2024), die Datenschutzerklärung ist an diese Seite angepasst (keine Cookies, Schadensformular, Spamschutz, lokale Schriften, Google Maps erst nach Klick). Hoster bleibt Mittwald (bestätigt). Adresse der IHK Offenbach im Impressum bestätigt. Herr Thiel wird in Version 5 nur im Impressum genannt.
 - Das Porträt von Dietmar Komp ist in Version 5 auf Kundenwunsch entfallen (Version 3/4 haben noch den Platzhalter `[FOTO]`). Echte Fotos von Büro oder Besichtigung wären weiterhin ein möglicher Gestaltungsschritt.
 - Formular auf dem Testserver: Die vorgeschaltete Firewall hat eine Ausnahme für `/senden.php` (erledigt). Bei erneutem HTTP 403 zuerst diese Ausnahme prüfen.
 - Servertest erledigt: Formularversand (Meldung und Eingangsbestätigung), HTTPS-Umleitung, `.htaccess` und Karte funktionieren auf dem Testserver. Bei Formularproblemen `'debug' => true` in `config/config.php` setzen, `[Diagnose: …]` auswerten, danach wieder `false`.
@@ -83,7 +83,7 @@ Git, PHP 8.x, Node.js (LTS), Composer installieren. `werkzeuge/komp-einrichten.b
 3. Upload-Paket mit `npm run paket` bauen, hochladen, auf dem Server prüfen (Formular mit `debug`, http→https, Karte), danach `debug` wieder `false`.
 4. Den veröffentlichten Stand markieren: `git tag live-JJJJ-MM-TT` und `git push origin live-JJJJ-MM-TT`. Zurück auf einen früheren Stand: Tag auschecken, Paket bauen, hochladen.
 5. Ab dann gilt: Arbeitskopie `C:\Temp\Komp\live` (`git clone -b live …`), alle Änderungen nur in `live`, jede Änderung testen, committen, pushen; jede Veröffentlichung bekommt einen neuen Tag. `design-v3/-v4/-v5` bleiben als Archiv unverändert.
-6. Beim Livegang `[DOMAIN]` prüfen (Canonical und JSON-LD zeigen bereits auf https://www.kfz-sachverstaendiger-komp.de/).
+6. ✔ Endgültige Adresse https://www.kfz-sachverstaendiger-komp.de/ ist in Canonical, Open Graph und JSON-LD eingetragen (geprüft 01.12.2026).
 
 ## Entscheidungen und Begründungen
 

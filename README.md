@@ -57,5 +57,4 @@ Ohne Node.js reicht für eine schnelle Vorschau auch `php -S 127.0.0.1:8080 -t p
 
 Im Code mit `[…]` markiert:
 
-- `[DOMAIN]` Canonical und JSON-LD-URL in `index.html`
 - `[BEWERTUNGEN]`, `[GOOGLE-PROFIL]` echte Google-Bewertungen und Link zum Unternehmensprofil
