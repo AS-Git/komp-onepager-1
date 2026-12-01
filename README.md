@@ -52,9 +52,3 @@ Ohne Node.js reicht für eine schnelle Vorschau auch `php -S 127.0.0.1:8080 -t p
 - Eingangsbestätigung an den Absender, wenn eine E-Mail-Adresse angegeben ist (`confirmation`). Sie enthält bewusst keine Formularinhalte, damit das Formular nicht zum Versand fremder Texte missbraucht werden kann.
 - Spamschutz ohne Captcha: Honeypot-Feld, Mindest-Ausfülldauer, Limit pro IP und Stunde (IP nur gehasht, temporär)
 - Keine Speicherung in einer Datenbank
-
-## Offene Platzhalter
-
-Im Code mit `[…]` markiert:
-
-- `[BEWERTUNGEN]`, `[GOOGLE-PROFIL]` echte Google-Bewertungen und Link zum Unternehmensprofil
