@@ -9,6 +9,10 @@ Options -Indexes
 
   # Alte Unterseiten der bisherigen Website auf die Startseite (direkt auf HTTPS, ohne Zwischenschritt)
   RewriteRule ^(kfz-sachverstaendigung|unverschuldeter-verkehrsunfall-tipps)/?$ https://%{HTTP_HOST}/ [R=301,L,NC,QSD]
+  # Seiten mit neuer Adresse (NE: # im Ziel nicht als %23 kodieren)
+  RewriteRule ^impressum/?$ https://%{HTTP_HOST}/impressum.html [R=301,L,NC,QSD]
+  RewriteRule ^datenschutz/?$ https://%{HTTP_HOST}/datenschutz.html [R=301,L,NC,QSD]
+  RewriteRule ^kontakt/?$ https://%{HTTP_HOST}/#kontakt [R=301,L,NC,QSD,NE]
 
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
