@@ -1,0 +1,5 @@
+# Alle Suchmaschinen und KI-Dienste dürfen die Website lesen
+User-agent: *
+Disallow:
+
+Sitemap: https://www.kfz-sachverstaendiger-komp.de/sitemap.xml

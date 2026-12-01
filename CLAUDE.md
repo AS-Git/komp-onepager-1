@@ -88,6 +88,7 @@ Git, PHP 8.x, Node.js (LTS), Composer installieren. `werkzeuge/komp-einrichten.b
 ## Entscheidungen und Begründungen
 
 - **Unterseiten:** Inhalt so breit wie auf der Startseite (Kundenwunsch). Externe Links immer mit `target="_blank" rel="noopener"` und verstecktem Hinweis „(öffnet in neuem Tab)“.
+- **Sitemap:** `public/sitemap.xml` enthält Startseite, Impressum und Datenschutz (Danke- und Fehlerseite sind `noindex`). Bei neuen oder entfernten Seiten und bei inhaltlichen Änderungen (`lastmod`) anpassen. `robots.txt` erlaubt alles; die `noindex`-Seiten dort nicht sperren, sonst wird `noindex` nicht gelesen.
 - **CSS-Cache:** `onepager.css` hängt mit `?v=JJJJMMTT` in allen fünf HTML-Seiten. Bei jeder CSS-Änderung hochzählen, sonst sehen Besucher bis zu eine Woche die alte Fassung.
 - **Kein Captcha.** Unfallopfer sollen ohne Hürde melden können. Spamschutz in Stufen (siehe oben). Falls im Betrieb Spam ankommt, in dieser Reihenfolge nachrüsten: (1) Zeitfeld `t` zur Pflicht machen (schließt Direktversand ohne Browser aus; ohne JavaScript dann nur Telefon), (2) Tageslimit insgesamt, (3) datenschutzfreundliches Captcha (ALTCHA selbst gehostet oder Friendly Captcha). Bisher nicht umgesetzt, Entscheidung des Auftraggebers offen.
 - **`senden.php` liegt im Webroot**, weil das Formular eine erreichbare Adresse braucht; Geheimnisse liegen in `config/` und `vendor/` außerhalb. Auf dem Testserver blockierte eine vorgeschaltete Firewall `.php`-Aufrufe (HTTP 403 „Anders und Seim stopped this request“); dafür gibt es eine Ausnahme für `/senden.php`.
